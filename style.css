@@ -23,3 +23,4 @@ details{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin
 .note{background:var(--soft);padding:14px 18px;border-radius:10px;font-size:15px}
 footer{background:var(--dark);color:#cbd2d9;margin-top:70px;padding:40px 0;font-size:14px}footer a{color:#fff;margin-right:16px}
 @media(max-width:760px){.split{grid-template-columns:1fr}header{position:static}}
+.product .btn{font-size:14px;padding:8px 14px}.product .btn.alt{padding:6px 12px}#filters button{border:1px solid var(--line);background:#fff;border-radius:30px;padding:8px 16px;margin:0 8px 8px 0;cursor:pointer}#filters button.on{background:var(--accent);color:#fff}[hidden]{display:none!important}nav{display:flex;flex-wrap:wrap;max-width:100%}nav a{white-space:nowrap}
